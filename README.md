@@ -69,10 +69,10 @@ Lately, free time goes to game development. Not the art or the story side, the s
 ## <sub>04 / WRITING</sub><br />Notes from working.
 
 <!-- BLOG-POST-LIST:START -->
+- [From Zero to Google Play: The Story Behind My First Game, Little Acre Tycoon](https://saurav-adhikari.medium.com/from-zero-to-google-play-the-story-behind-my-first-game-little-acre-tycoon-13677aede7da?source=rss-2db942015095------2)
 - [Multi-Project&lpar;Account&rpar; service account in GCP](https://articles.wesionary.team/multi-project-account-service-account-in-gcp-ba8f8821347e?source=rss-2db942015095------2)
 - [Automate adding Github environments/repository secrets](https://articles.wesionary.team/automate-adding-github-environments-repository-secrets-64de7d1235e7?source=rss-2db942015095------2)
 - [Provision AWS resources using Terraform — IaC](https://articles.wesionary.team/provision-aws-resources-using-terraform-iac-a263dca48059?source=rss-2db942015095------2)
-- [Getting started with Terraform — For aspiring DevOps Engineer](https://articles.wesionary.team/getting-started-with-terraform-for-aspiring-devops-engineer-99b413239bb?source=rss-2db942015095------2)
 <!-- BLOG-POST-LIST:END -->
 
 [View all on Medium →](https://medium.com/@saurav-adhikari)
